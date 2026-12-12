@@ -12,6 +12,8 @@ from .themes import theme_options
 class Main(BaseModule):
     """ErisPulse modern help module (Takumi-rendered, i18n-aware)."""
 
+    min_sdk_version = "2.10.0"
+
     @dataclass
     class ConfigClass(BaseConfig):
         show_hidden_commands: bool = field(
